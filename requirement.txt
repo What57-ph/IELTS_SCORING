@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+transformers
+peft
+accelerate
+torch
+bitsandbytes
+sentencepiece
+
+
+pip install torch --index-url https://download.pytorch.org/whl/cu118
+pip install --upgrade pip && pip install fastapi uvicorn pydantic transformers>=4.35.0 peft>=0.5.0 accelerate>=0.24.0 bitsandbytes regex tqdm
+
